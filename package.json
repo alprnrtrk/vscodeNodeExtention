@@ -1,0 +1,36 @@
+{
+  "name": "blueprint-bubbles",
+  "displayName": "Blueprint Bubble Canvas",
+  "description": "Visual function bubbles and connections inspired by Unreal Engine Blueprints.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.86.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:blueprintBubbles.openCanvas"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "blueprintBubbles.openCanvas",
+        "title": "Blueprint Bubbles: Open Canvas"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "echo 'No lint task configured'",
+    "test": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "typescript": "^5.3.3",
+    "vscode": "^1.86.0"
+  }
+}
